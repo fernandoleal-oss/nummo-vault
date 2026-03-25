@@ -1,0 +1,239 @@
+{
+  "main": {
+    "id": "dc4e1ba741894e9b",
+    "type": "split",
+    "children": [
+      {
+        "id": "bbb49ee1b0ef7ac1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7b7d7e1358c72c56",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Visualização em gráfico"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "3d30b4466556a9fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "752d250515609358",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7fa1f85bfe1faa8",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "f644f14a3610f2bb",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "27842ecd637f5b83",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "2c4f776fe0960c11",
+    "type": "split",
+    "children": [
+      {
+        "id": "e964e28a04dc9493",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2ec5c8f1d073e774",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bem-vindo.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos para Bem-vindo"
+            }
+          },
+          {
+            "id": "5babf92738fe7888",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bem-vindo.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída para Bem-vindo"
+            }
+          },
+          {
+            "id": "a9316b2919f0d16d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "9f89748abb78417d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "efd94b3ec6d823dc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bem-vindo.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário de Bem-vindo"
+            }
+          },
+          {
+            "id": "3fb8b43162e932b4",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Bem-vindo.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Notas de rodapé"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false,
+      "workspaces:Gerenciar leiautes da área de trabalho": false,
+      "zk-prefixer:Criar nova nota única": false,
+      "random-note:Abrir nota aleatória": false
+    }
+  },
+  "active": "7b7d7e1358c72c56",
+  "lastOpenFiles": [
+    "projetos/nummo/ops-live.md",
+    "templates/incidente.md",
+    "templates/reuniao.md",
+    "templates/decisao.md",
+    "templates/projeto-status.md",
+    "templates/daily.md",
+    "templates",
+    "daily/2026-03-25.md",
+    "projetos/nummo/automacoes-scheduled.md",
+    "000-contexto.md",
+    "daily/2026-03-24.md",
+    "projetos/nummo/lovable-app.md",
+    "projetos/nummo/pesquisa-beta.md",
+    "referencia/contatos-chave.md",
+    "referencia/stack-tecnico.md",
+    "carreira/linkedin.md",
+    "carreira/transicao-pm.md",
+    "trabalho/agencia-we/status.md",
+    "trabalho/wbd-oscar/status.md",
+    "trabalho/wbd-oscar",
+    "projetos/peptide-protocol/status.md",
+    "projetos/clapset/status.md",
+    "projetos/lumic/status.md",
+    "projetos/nummo/identidade-visual.md",
+    "projetos/nummo/marketing.md",
+    "projetos/nummo/status.md",
+    "projetos/nummo/usuarios-top.md",
+    "projetos/nummo/analytics.md",
+    "Sem título.base",
+    "Sem título.canvas",
+    "daily",
+    "referencia",
+    "carreira",
+    "trabalho/agencia-we",
+    "trabalho",
+    "projetos/peptide-protocol",
+    "projetos/clapset"
+  ]
+}
